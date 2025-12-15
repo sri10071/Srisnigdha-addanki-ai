@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data (keep schemas/samples only)
+**/data/raw/**
+**/data/processed/**
+*.parquet
+
+# Large artifacts
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+# Secrets
+.env
